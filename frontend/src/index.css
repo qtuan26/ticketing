@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme {
+  --color-ink: #0a0e0b;
+  --color-brand: #14e06e;
+  --color-brand-deep: #08783d;
+  --color-mist: #f3f5f3;
+  --font-sans: "Be Vietnam Pro", sans-serif;
+  --font-display: "Space Grotesk", "Be Vietnam Pro", sans-serif;
+}
