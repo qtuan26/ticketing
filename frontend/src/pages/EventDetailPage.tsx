@@ -21,6 +21,7 @@ export default function EventDetailPage() {
               <div key={k}><dt className="text-xs uppercase tracking-widest text-white/40">{k}</dt><dd className="font-semibold">{v}</dd></div>
             ))}
           </dl>
+          <Link to={`/su-kien/${e.slug}/chon-ghe`} className="mt-10 inline-block rounded-full bg-brand px-8 py-3 font-semibold text-ink">Chọn ghế</Link>
         </div>
       </div>
     </main>
