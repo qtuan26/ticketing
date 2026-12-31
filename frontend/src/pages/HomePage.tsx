@@ -6,7 +6,7 @@ export default function HomePage() {
   return (
     <main>
       <div className="bg-ink text-white">
-        <div className="mx-auto grid max-w-6xl gap-7 px-4 py-8 lg:grid-cols-[1fr_380px]">
+        <div className="grid min-h-[calc(100svh-5rem)] w-full gap-7 px-4 py-8 sm:px-10 lg:grid-cols-[1fr_420px]">
           <HeroBanner />
           <SaleSchedule />
         </div>

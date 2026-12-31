@@ -1,9 +1,11 @@
 import { Link, useParams } from 'react-router-dom'
-import { cover, EVENTS, money } from '../features/events/data'
+import { cover, money, useEvents } from '../features/events/data'
 
 export default function EventDetailPage() {
   const { slug } = useParams()
-  const e = EVENTS.find((x) => x.slug === slug)
+  const { events, error } = useEvents()
+  if (!events && !error) return <main className="p-10">Đang tải…</main>
+  const e = events?.find((x) => x.slug === slug)
   if (!e) return <main className="p-10">Không tìm thấy sự kiện. <Link to="/" className="underline">Về trang chủ</Link></main>
   const info = [['Thời gian', `${e.date} · ${e.time}`], ['Địa điểm', e.venue], ['Giá vé', `Từ ${money(e.price)}`], ['Ban tổ chức', 'Chốt Live']]
   return (
